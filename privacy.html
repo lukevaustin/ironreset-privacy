@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IRONRESET — Gizlilik Politikası, KVKK & Hesap Silme | Privacy & Account Deletion</title>
+  <style>
+    :root {
+      --bg: #09090b;
+      --card: #121216;
+      --card-2: #18181f;
+      --border: #27272a;
+      --text: #f4f4f5;
+      --muted: #a1a1aa;
+      --accent: #10b981;
+      --accent-soft: rgba(16, 185, 129, 0.14);
+      --danger: #f87171;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 20px 14px 48px;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; }
+    .top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 16px 18px;
+      margin-bottom: 16px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .logo {
+      width: 40px; height: 40px; border-radius: 12px;
+      background: var(--accent); color: #052e16;
+      font-weight: 900; font-size: 15px;
+      display: flex; align-items: center; justify-content: center;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    .brand-title { font-weight: 900; font-size: 16px; }
+    .brand-sub { color: var(--accent); font-size: 12px; font-weight: 700; }
+    .lang-switch {
+      display: inline-flex; background: var(--card-2);
+      border: 1px solid var(--border); border-radius: 12px;
+      padding: 3px; gap: 4px;
+    }
+    .lang-btn {
+      border: 0; background: transparent; color: var(--muted);
+      font-weight: 800; font-size: 12px; padding: 6px 12px;
+      border-radius: 9px; cursor: pointer;
+    }
+    .lang-btn.active { background: var(--accent); color: #052e16; }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 20px; padding: 20px; margin-bottom: 14px;
+    }
+    .card.del-box {
+      border-color: rgba(248, 113, 113, 0.45);
+      background: linear-gradient(180deg, rgba(248, 113, 113, 0.07), var(--card));
+    }
+    h1 { margin: 0 0 6px; font-size: 22px; font-weight: 900; }
+    h2 { margin: 0 0 8px; font-size: 16px; font-weight: 800; color: var(--accent); }
+    .del-box h2 { color: var(--danger); }
+    p { margin: 0 0 10px; color: #d4d4d8; font-size: 14px; }
+    p:last-child { margin-bottom: 0; }
+    ul { margin: 6px 0 10px; padding-left: 20px; color: #d4d4d8; font-size: 14px; }
+    li { margin-bottom: 6px; }
+    .meta { color: var(--muted); font-size: 12px; font-weight: 600; }
+    .pill {
+      display: inline-block; background: var(--accent-soft); color: var(--accent);
+      border: 1px solid rgba(16, 185, 129, 0.35); border-radius: 999px;
+      padding: 3px 10px; font-size: 11px; font-weight: 800; margin-bottom: 8px;
+    }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <div class="brand">
+        <div class="logo">IR</div>
+        <div>
+          <div class="brand-title">IRONRESET — Fitness RPG</div>
+          <div class="brand-sub">Rellin Studio • v1.5.2</div>
+        </div>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language selector">
+        <button type="button" id="btn-tr" class="lang-btn active" onclick="setPageLang('tr')">Türkçe</button>
+        <button type="button" id="btn-en" class="lang-btn" onclick="setPageLang('en')">English</button>
+      </div>
+    </div>
+
+    <div id="sec-tr">
+      <div class="card">
+        <span class="pill">6698 SAYILI KVKK &amp; GDPR AYDINLATMA METNİ</span>
+        <h1>Gizlilik Politikası ve Kişisel Verilerin Korunması</h1>
+        <div class="meta">Veri Sorumlusu: Rellin Studio (IRONRESET) • Son Güncelleme: Aralık 2026</div>
+        <p style="margin-top:12px;">
+          IRONRESET, calisthenics antrenmanlarını, su ve kilo hedeflerini, rozetleri ve haftalık lig ilerlemelerini takip eden bir fitness RPG uygulamasıdır. Uygulama <strong>Misafir Modu</strong>nda veya isteğe bağlı <strong>Bulut Hesabı</strong> ile kullanılabilir.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>1. Hangi Veriler İşlenir?</h2>
+        <ul>
+          <li><strong>Misafir Modu:</strong> Profil bilgileri, antrenman geçmişi, su/kilo kayıtları ve ayarlar yalnızca kullanıcının cihazındaki yerel depolamada kalır.</li>
+          <li><strong>Bulut Hesabı (İsteğe Bağlı):</strong> E-posta ve şifre ile Bulut Hesabı oluşturulduğunda veya giriş yapıldığında; e-posta adresi, takma ad (nickname), seviye/XP/seri/lig verileri ve uygulama durum kaydı yedekleme ve senkronizasyon amacıyla işlenir.</li>
+          <li><strong>Haftalık Ligler:</strong> Seviye 5 ve üzeri bulut kullanıcılarının takma adı, lig seviyesi, haftalık XP’si ve serisi haftalık lig tablosunda görünür.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>2. Sunucular ve Hizmet Sağlayıcılar</h2>
+        <ul>
+          <li><strong>Bulut ve Kimlik Doğrulama (Supabase):</strong> Avrupa Birliği sınırları içindeki <strong>Supabase (İrlanda / eu-west-1)</strong> sunucuları kullanılır.</li>
+          <li><strong>Reklam Hizmetleri (Google AdMob):</strong> Ücretsiz sürümde reklam sunumu ve Avrupa (EEA/UK) gizlilik onay akışı (UMP) Google AdMob üzerinden yürütülür.</li>
+          <li><strong>Analitik ve İzleyici Politikası:</strong> Üçüncü taraf reklam/analitik SDK’ları veya harici izleme çerezleri kullanılmaz.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>3. Güvenlik ve KVKK / GDPR Hakların</h2>
+        <p>
+          Veriler TLS şifrelemesi ile aktarılır ve veritabanında satır düzeyi güvenlik (RLS) ile korunur. KVKK Madde 11 ve GDPR kapsamında erişim, düzeltme, silme ve itiraz haklarına sahipsin.
+        </p>
+      </div>
+
+      <div class="card del-box">
+        <h2>4. Hesap ve Verilerin Kalıcı Olarak Silinmesi</h2>
+        <ul>
+          <li><strong>Uygulama İçinden Anında Silme:</strong> Uygulamayı aç → <strong>Ayarlar</strong> (sağ üst dişli ikonu) → <strong>Hesabı Sil</strong> → <strong>Evet, Sil</strong> adımını izle. Bu işlem hem Supabase sunucusundaki hesabı/kayıtları hem de cihazdaki verileri kalıcı olarak siler.</li>
+          <li><strong>Uygulamaya Erişemeden Silme Talebi:</strong> Uygulamayı sildiysen veya hesabına erişemiyorsan, kayıtlı e-posta adresinden <strong>rellinstudio@gmail.com</strong> adresine “IRONRESET Hesap Silme Talebi” başlığıyla yazarak kalıcı silme talep edebilirsin.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div id="sec-en" class="hidden">
+      <div class="card">
+        <span class="pill">PRIVACY POLICY &amp; GDPR / KVKK NOTICE</span>
+        <h1>Privacy Policy &amp; Account Deletion</h1>
+        <div class="meta">Data Controller: Rellin Studio (IRONRESET) • Last Updated: December 2026</div>
+        <p style="margin-top:12px;">
+          IRONRESET is a fitness RPG app for tracking workouts, hydration, weight logs, badges, and weekly leagues. You can use it in <strong>Guest Mode</strong> or with an optional <strong>Cloud Account</strong>.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>1. Data We Process</h2>
+        <ul>
+          <li><strong>Guest Mode:</strong> Profile details, workout history, water/weight logs, and settings stay strictly on your device.</li>
+          <li><strong>Cloud Account (Optional):</strong> When you sign up or sign in to a Cloud Account, your email, nickname, level/XP/streak/league stats, and saved state are stored for backup and sync.</li>
+          <li><strong>Weekly Leagues:</strong> For Level 5+ cloud users, your nickname, league tier, weekly XP, and streak appear on the weekly leaderboard.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>2. Infrastructure &amp; Third-Party Services</h2>
+        <ul>
+          <li><strong>Cloud &amp; Auth (Supabase):</strong> Hosted on <strong>Supabase (European Union — Ireland / eu-west-1)</strong>.</li>
+          <li><strong>Ads (Google AdMob):</strong> Ads and EEA/UK privacy consent flows (UMP) are served via Google AdMob.</li>
+          <li><strong>No Third-Party Trackers:</strong> No third-party behavioral ad trackers or external analytics SDKs are used.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>3. Security &amp; Privacy Rights</h2>
+        <p>
+          Data is encrypted in transit (TLS) and protected by Row Level Security (RLS). Under GDPR and KVKK, you may request access, rectification, deletion, or object to processing.
+        </p>
+      </div>
+
+      <div class="card del-box">
+        <h2>4. Permanently Deleting Your Account &amp; Data</h2>
+        <ul>
+          <li><strong>In-App Deletion:</strong> Open IRONRESET → <strong>Settings</strong> (top-right gear icon) → <strong>Delete Account</strong> → <strong>Yes, Delete</strong>. This permanently removes your Supabase account/records and local device data.</li>
+          <li><strong>External Deletion Request:</strong> If you no longer have the app or cannot access your account, email <strong>rellinstudio@gmail.com</strong> from your registered email address with the subject “IRONRESET Account Deletion Request” for permanent deletion.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function setPageLang(lang) {
+      var isTr = lang === "tr";
+      document.documentElement.lang = isTr ? "tr" : "en";
+      document.getElementById("sec-tr").classList.toggle("hidden", !isTr);
+      document.getElementById("sec-en").classList.toggle("hidden", isTr);
+      document.getElementById("btn-tr").classList.toggle("active", isTr);
+      document.getElementById("btn-en").classList.toggle("active", !isTr);
+    }
+  </script>
+</body>
+</html>
