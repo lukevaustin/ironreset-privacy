@@ -90,7 +90,7 @@
         <div class="logo">IR</div>
         <div>
           <div class="brand-title">IRONRESET — Fitness RPG</div>
-          <div class="brand-sub">Rellin Studio • v1.5.2</div>
+          <div class="brand-sub">Rellin Studio • v1.5.3</div>
         </div>
       </div>
       <div class="lang-switch" role="group" aria-label="Language selector">
@@ -110,35 +110,39 @@
       </div>
 
       <div class="card">
-        <h2>1. Hangi Veriler İşlenir?</h2>
+        <h2>1. Hangi Veriler İşlenir ve Hukuki Dayanak</h2>
         <ul>
-          <li><strong>Misafir Modu:</strong> Profil bilgileri, antrenman geçmişi, su/kilo kayıtları ve ayarlar yalnızca kullanıcının cihazındaki yerel depolamada kalır.</li>
-          <li><strong>Bulut Hesabı (İsteğe Bağlı):</strong> E-posta ve şifre ile Bulut Hesabı oluşturulduğunda veya giriş yapıldığında; e-posta adresi, takma ad (nickname), seviye/XP/seri/lig verileri ve uygulama durum kaydı yedekleme ve senkronizasyon amacıyla işlenir.</li>
-          <li><strong>Haftalık Ligler:</strong> Seviye 5 ve üzeri bulut kullanıcılarının takma adı, lig seviyesi, haftalık XP’si ve serisi haftalık lig tablosunda görünür.</li>
+          <li><strong>Misafir Modu:</strong> Profil bilgileri, antrenman geçmişi, su/kilo kayıtları ve ayarlar yalnızca kullanıcının cihazındaki yerel depolamada kalır ve sunucularımıza gönderilmez.</li>
+          <li><strong>Bulut Hesabı (İsteğe Bağlı):</strong> E-posta ve şifre ile Bulut Hesabı oluşturulduğunda veya giriş yapıldığında; e-posta adresi, takma ad (nickname), <strong>yaş, cinsiyet, boy, kilo ve kilo geçmişi, hedef kilo, su kayıtları, antrenman geçmişi</strong>, seviye/XP/seri/lig istatistikleri ve uygulama durum kaydı yedekleme ve cihazlar arası senkronizasyon amacıyla işlenir.</li>
+          <li><strong>Sağlık/Vücut Verileri ve Açık Rıza:</strong> Yaş, cinsiyet, boy, kilo, kilo geçmişi, hedef kilo ve antrenman geçmişi sağlıkla ilişkili veriler sayılabileceğinden, bu verilerin bulutta saklanması yalnızca Bulut Hesabı oluştururken verdiğin <strong>açık rızaya</strong> dayanır. Açık rızanı dilediğin zaman hesabını silerek geri çekebilirsin.</li>
+          <li><strong>Haftalık Ligler:</strong> Seviye 5 ve üzeri bulut kullanıcılarının yalnızca takma adı, lig seviyesi, haftalık XP’si ve serisi haftalık lig tablosunda görünür; vücut ölçüleri veya e-posta adresi diğer kullanıcılarla paylaşılmaz.</li>
         </ul>
       </div>
 
       <div class="card">
-        <h2>2. Sunucular ve Hizmet Sağlayıcılar</h2>
+        <h2>2. Sunucular, Reklam ve Hizmet Sağlayıcılar</h2>
         <ul>
           <li><strong>Bulut ve Kimlik Doğrulama (Supabase):</strong> Avrupa Birliği sınırları içindeki <strong>Supabase (İrlanda / eu-west-1)</strong> sunucuları kullanılır.</li>
-          <li><strong>Reklam Hizmetleri (Google AdMob):</strong> Ücretsiz sürümde reklam sunumu ve Avrupa (EEA/UK) gizlilik onay akışı (UMP) Google AdMob üzerinden yürütülür.</li>
-          <li><strong>Analitik ve İzleyici Politikası:</strong> Üçüncü taraf reklam/analitik SDK’ları veya harici izleme çerezleri kullanılmaz.</li>
+          <li><strong>Reklam Hizmetleri (Google AdMob):</strong> Ücretsiz sürümde reklam sunumu ve Avrupa (EEA/UK) gizlilik onay akışı (UMP) Google AdMob üzerinden yürütülür. Google AdMob, reklam gösterimi ve geçersiz trafik önleme amacıyla <strong>reklam kimliği (Advertising ID) ve temel cihaz bilgisi</strong> toplayabilir; bu veriler Google’ın kendi Gizlilik Politikasına tabidir.</li>
+          <li><strong>18 Yaş Altı Kullanıcılar (13–17 Yaş):</strong> 13–17 yaş aralığındaki kullanıcılar için reklamlar kişiselleştirilmeden (yaş altı onay işaretiyle) sunulur.</li>
+          <li><strong>Diğer Analitik ve İzleme SDK’ları:</strong> Google AdMob dışında başka hiçbir üçüncü taraf analitik, davranışsal izleme veya reklam SDK’sı kullanılmaz.</li>
         </ul>
       </div>
 
       <div class="card">
-        <h2>3. Güvenlik ve KVKK / GDPR Hakların</h2>
-        <p>
-          Veriler TLS şifrelemesi ile aktarılır ve veritabanında satır düzeyi güvenlik (RLS) ile korunur. KVKK Madde 11 ve GDPR kapsamında erişim, düzeltme, silme ve itiraz haklarına sahipsin.
-        </p>
+        <h2>3. Güvenlik, Saklama Süresi ve KVKK / GDPR Hakların</h2>
+        <ul>
+          <li><strong>Güvenlik:</strong> Veriler TLS şifrelemesi ile aktarılır ve veritabanında satır düzeyi güvenlik (RLS) kurallarıyla korunur.</li>
+          <li><strong>Saklama Süresi:</strong> Bulut verilerin hesabın silinene kadar saklanır. Hesap silme işlemi veya talebi üzerine tüm bulut verilerin makul süre içinde kalıcı olarak silinir.</li>
+          <li><strong>Hakların:</strong> KVKK Madde 11 ve GDPR kapsamında verilerine erişim, düzeltme, silme, açık rızayı geri çekme ve işlemeye itiraz haklarına sahipsin.</li>
+        </ul>
       </div>
 
       <div class="card del-box">
         <h2>4. Hesap ve Verilerin Kalıcı Olarak Silinmesi</h2>
         <ul>
-          <li><strong>Uygulama İçinden Anında Silme:</strong> Uygulamayı aç → <strong>Ayarlar</strong> (sağ üst dişli ikonu) → <strong>Hesabı Sil</strong> → <strong>Evet, Sil</strong> adımını izle. Bu işlem hem Supabase sunucusundaki hesabı/kayıtları hem de cihazdaki verileri kalıcı olarak siler.</li>
-          <li><strong>Uygulamaya Erişemeden Silme Talebi:</strong> Uygulamayı sildiysen veya hesabına erişemiyorsan, kayıtlı e-posta adresinden <strong>rellinstudio@gmail.com</strong> adresine “IRONRESET Hesap Silme Talebi” başlığıyla yazarak kalıcı silme talep edebilirsin.</li>
+          <li><strong>Uygulama İçinden Anında Silme:</strong> Uygulamayı aç → <strong>Ayarlar</strong> (sağ üst dişli ikonu) → <strong>Hesabı Sil</strong> → <strong>Evet, Sil</strong> adımını izle. Bu işlem hem Supabase sunucusundaki hesabını/kayıtlarını hem de cihazdaki verileri kalıcı olarak siler.</li>
+          <li><strong>Uygulamaya Erişemeden Silme Talebi:</strong> Uygulamayı sildiysen veya hesabına erişemiyorsan, kayıtlı e-posta adresinden <strong>rellinstudio@gmail.com</strong> adresine “IRONRESET Hesap Silme Talebi” başlığıyla yazarak kalıcı silme talep edebilirsin; talebin üzerine verilerin makul süre içinde kalıcı olarak silinir.</li>
         </ul>
       </div>
     </div>
@@ -154,35 +158,39 @@
       </div>
 
       <div class="card">
-        <h2>1. Data We Process</h2>
+        <h2>1. Data We Process &amp; Legal Basis</h2>
         <ul>
-          <li><strong>Guest Mode:</strong> Profile details, workout history, water/weight logs, and settings stay strictly on your device.</li>
-          <li><strong>Cloud Account (Optional):</strong> When you sign up or sign in to a Cloud Account, your email, nickname, level/XP/streak/league stats, and saved state are stored for backup and sync.</li>
-          <li><strong>Weekly Leagues:</strong> For Level 5+ cloud users, your nickname, league tier, weekly XP, and streak appear on the weekly leaderboard.</li>
+          <li><strong>Guest Mode:</strong> Profile details, workout history, water/weight logs, and settings stay strictly on your device and are not sent to our servers.</li>
+          <li><strong>Cloud Account (Optional):</strong> When you sign up or sign in to a Cloud Account, your email, nickname, <strong>age, sex, height, weight and weight history, target weight, hydration logs, workout history</strong>, level/XP/streak/league stats, and saved app state are stored for backup and cross-device sync.</li>
+          <li><strong>Health-Related Data &amp; Explicit Consent:</strong> Because age, sex, height, weight, weight history, target weight, and workout history may constitute health-related data under GDPR/KVKK, cloud storage of these records relies on your <strong>explicit consent</strong> given during account creation. You may withdraw your consent at any time by deleting your account.</li>
+          <li><strong>Weekly Leagues:</strong> For Level 5+ cloud users, only your nickname, league tier, weekly XP, and streak appear on the weekly leaderboard; body measurements and email addresses are never shared with other users.</li>
         </ul>
       </div>
 
       <div class="card">
-        <h2>2. Infrastructure &amp; Third-Party Services</h2>
+        <h2>2. Infrastructure, Ads &amp; Third-Party Services</h2>
         <ul>
           <li><strong>Cloud &amp; Auth (Supabase):</strong> Hosted on <strong>Supabase (European Union — Ireland / eu-west-1)</strong>.</li>
-          <li><strong>Ads (Google AdMob):</strong> Ads and EEA/UK privacy consent flows (UMP) are served via Google AdMob.</li>
-          <li><strong>No Third-Party Trackers:</strong> No third-party behavioral ad trackers or external analytics SDKs are used.</li>
+          <li><strong>Advertising (Google AdMob):</strong> Ads and EEA/UK privacy consent flows (UMP) are served via Google AdMob. Google AdMob may collect the <strong>Advertising ID and basic device information</strong> for ad delivery and fraud prevention, subject to Google’s Privacy Policy.</li>
+          <li><strong>Users Under 18 (Ages 13–17):</strong> For users aged 13–17, ads are requested as non-personalized (tagged for under age of consent).</li>
+          <li><strong>Other Analytics &amp; Tracking SDKs:</strong> Aside from Google AdMob, no other third-party analytics, behavioral tracking, or advertising SDKs are used.</li>
         </ul>
       </div>
 
       <div class="card">
-        <h2>3. Security &amp; Privacy Rights</h2>
-        <p>
-          Data is encrypted in transit (TLS) and protected by Row Level Security (RLS). Under GDPR and KVKK, you may request access, rectification, deletion, or object to processing.
-        </p>
+        <h2>3. Security, Retention &amp; Privacy Rights</h2>
+        <ul>
+          <li><strong>Security:</strong> Data is encrypted in transit (TLS) and protected by Row Level Security (RLS) so only your account can access your save.</li>
+          <li><strong>Retention:</strong> Cloud data is retained until your account is deleted. Upon account deletion or a verified deletion request, your data is permanently deleted within a reasonable timeframe.</li>
+          <li><strong>Your Rights:</strong> Under GDPR and KVKK, you may request access, rectification, erasure, withdrawal of consent, or object to processing.</li>
+        </ul>
       </div>
 
       <div class="card del-box">
         <h2>4. Permanently Deleting Your Account &amp; Data</h2>
         <ul>
           <li><strong>In-App Deletion:</strong> Open IRONRESET → <strong>Settings</strong> (top-right gear icon) → <strong>Delete Account</strong> → <strong>Yes, Delete</strong>. This permanently removes your Supabase account/records and local device data.</li>
-          <li><strong>External Deletion Request:</strong> If you no longer have the app or cannot access your account, email <strong>rellinstudio@gmail.com</strong> from your registered email address with the subject “IRONRESET Account Deletion Request” for permanent deletion.</li>
+          <li><strong>External Deletion Request:</strong> If you no longer have the app or cannot access your account, email <strong>rellinstudio@gmail.com</strong> from your registered email address with the subject “IRONRESET Account Deletion Request”; upon request, your data will be permanently deleted within a reasonable timeframe.</li>
         </ul>
       </div>
     </div>
