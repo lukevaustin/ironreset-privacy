@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IRONRESET — Hesap ve Veri Silme / Account Deletion</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b0f14;
+      --card: #121821;
+      --border: #233041;
+      --text: #e6edf3;
+      --muted: #9aa7b8;
+      --accent: #38bdf8;
+      --danger: #f87171;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 64px;
+    }
+    .container { max-width: 780px; margin: 0 auto; }
+    header, section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 18px;
+    }
+    h1 { margin: 0 0 8px; font-size: 24px; color: var(--danger); }
+    h2 { margin: 0 0 12px; font-size: 19px; color: var(--accent); border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+    h3 { margin: 16px 0 6px; font-size: 15px; color: #f1f5f9; }
+    p, li { color: #cbd5e1; font-size: 15px; }
+    ol, ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      background: rgba(248, 113, 113, 0.14);
+      border: 1px solid rgba(248, 113, 113, 0.5);
+      color: #fecaca;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .btn:hover { background: rgba(248, 113, 113, 0.24); }
+    a { color: var(--accent); }
+    code { background: #0d131b; border: 1px solid var(--border); padding: 1px 6px; border-radius: 6px; font-size: 13px; }
+    footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 24px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>IRONRESET — Hesap ve Veri Silme / Account Deletion</h1>
+      <p style="margin:0;color:var(--muted);font-size:14px;">
+        Geliştirici / Developer: <strong>Rellin Studio</strong> · Paket / Package: <code>com.ironreset.app</code> · <a href="./index.html">Gizlilik Politikası / Privacy Policy</a>
+      </p>
+    </header>
+
+    <section>
+      <h2>Türkçe — Hesabınızı ve Verilerinizi Silme</h2>
+      <p><strong>IRONRESET</strong> hesabınızı ve ilişkili tüm bulut verilerinizi aşağıdaki iki yoldan biriyle kalıcı olarak silebilirsiniz (uygulamayı yeniden yüklemenize gerek yoktur):</p>
+      <ol>
+        <li><strong>Uygulama olmadan (E-posta ile Talep):</strong> Kayıtlı e-posta adresinizden <a href="mailto:rellinstudio@gmail.com?subject=IRONRESET%20Hesap%20Silme%20Talebi">rellinstudio@gmail.com</a> adresine <em>"IRONRESET Hesap Silme Talebi"</em> konusuyla mesaj gönderin. Talebiniz doğrulandıktan sonra en geç <strong>7 iş günü</strong> içinde (en fazla 30 gün) hesabınız ve verileriniz kalıcı olarak silinir ve size e-posta ile bilgi verilir.</li>
+        <li><strong>Uygulama içinden:</strong> IRONRESET'i açıp Profil / Ayarlar bölümündeki <em>Hesabı Sil</em> seçeneğini onaylayarak silme işlemini doğrudan başlatabilirsiniz.</li>
+      </ol>
+      <a class="btn" href="mailto:rellinstudio@gmail.com?subject=IRONRESET%20Hesap%20Silme%20Talebi&body=Merhaba%2C%20IRONRESET%20hesab%C4%B1m%C4%B1n%20ve%20ba%C4%9Fl%C4%B1%20t%C3%BCm%20verilerimin%20kal%C4%B1c%C4%B1%20olarak%20silinmesini%20talep%20ediyorum.">E-posta ile Silme Talebi Gönder</a>
+
+      <h3>Silinen Veriler</h3>
+      <ul>
+        <li>Kimlik doğrulama kaydınız (e-posta adresi, parola özeti ve kullanıcı kimliği)</li>
+        <li>Profil ve lig verileriniz (takma ad, seviye, XP, seri, lig kademesi, rekorlar)</li>
+        <li>Oyun ekonomisi ve envanteriniz (<code>Iron Coin</code> bakiyesi, sahip olunan/kuşanılan karakter ve çerçeveler, tüketilebilir eşya stok ve kullanım kayıtları, bulut yedekleri)</li>
+        <li>Ödül talep kayıtları ve <em>Seri Kurtarma</em> kullanım geçmişi</li>
+      </ul>
+
+      <h3>Saklanabilecek Veriler</h3>
+      <ul>
+        <li>Sadece güvenlik, sahtecilik önleme veya yasal yükümlülük kapsamında gereken sınırlı sunucu/altyapı günlükleri (Supabase'in standart otomatik yedek ve log döngüleri dahil) kısa süreli olarak tutulabilir ve süre dolduğunda otomatik temizlenir.</li>
+        <li>Cihazınızda çevrimdışı tutulan veriler (uygulama hesapsız kullanılıyorsa) uygulama verilerini temizlediğinizde veya uygulamayı kaldırdığınızda cihazınızdan silinir.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>English — Request Account &amp; Data Deletion</h2>
+      <p>You can permanently delete your <strong>IRONRESET</strong> account and associated cloud data without reinstalling the app:</p>
+      <ol>
+        <li><strong>Without the app (Web / Email Request):</strong> Send an email from your registered address to <a href="mailto:rellinstudio@gmail.com?subject=IRONRESET%20Account%20Deletion%20Request">rellinstudio@gmail.com</a> with the subject <em>"IRONRESET Account Deletion Request"</em>. After verifying account ownership, we will permanently delete your account and associated data within <strong>7 business days</strong> (and no later than 30 days) and send confirmation.</li>
+        <li><strong>In-app:</strong> Open IRONRESET, go to Profile / Settings, and confirm <em>Delete Account</em>.</li>
+      </ol>
+      <a class="btn" href="mailto:rellinstudio@gmail.com?subject=IRONRESET%20Account%20Deletion%20Request&body=Hello%2C%20I%20request%20permanent%20deletion%20of%20my%20IRONRESET%20account%20and%20all%20associated%20cloud%20data.">Send Deletion Request Email</a>
+
+      <h3>Data Permanently Deleted</h3>
+      <ul>
+        <li>Authentication record (email address, password hash, and user ID)</li>
+        <li>Profile &amp; league data (nickname, level, XP, streak, league tier, personal records)</li>
+        <li>Economy &amp; inventory (<code>Iron Coin</code> balance, owned/equipped heroes &amp; frames, consumable stock/boost state, cloud save data)</li>
+        <li>Reward claim history and <em>Streak Freeze</em> usage logs</li>
+      </ul>
+
+      <h3>Data That May Be Retained Temporarily</h3>
+      <ul>
+        <li>Minimal security/infrastructure logs and automated database backups kept solely for security, fraud prevention, or legal compliance, automatically purged after the provider's standard retention cycle.</li>
+        <li>Offline data stored only on your device is removed when you clear app storage or uninstall IRONRESET.</li>
+      </ul>
+    </section>
+
+    <footer>
+      © 2026 Rellin Studio · IRONRESET · <a href="./index.html">Gizlilik Politikası / Privacy Policy</a>
+    </footer>
+  </div>
+</body>
+</html>
