@@ -1,210 +1,238 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="tr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>IRONRESET — Gizlilik Politikası, KVKK & Hesap Silme | Privacy & Account Deletion</title>
+  <title>IRONRESET — Gizlilik Politikası / Privacy Policy (v1.5.6)</title>
   <style>
     :root {
-      --bg: #09090b;
-      --card: #121216;
-      --card-2: #18181f;
-      --border: #27272a;
-      --text: #f4f4f5;
-      --muted: #a1a1aa;
-      --accent: #10b981;
-      --accent-soft: rgba(16, 185, 129, 0.14);
+      color-scheme: dark;
+      --bg: #0b0f14;
+      --card: #121821;
+      --border: #233041;
+      --text: #e6edf3;
+      --muted: #9aa7b8;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.12);
+      --warn: #f59e0b;
       --danger: #f87171;
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.6;
-      padding: 20px 14px 48px;
+      line-height: 1.65;
+      padding: 24px 16px 64px;
     }
-    .wrap { max-width: 780px; margin: 0 auto; }
-    .top {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
+    .container { max-width: 820px; margin: 0 auto; }
+    header {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 16px 18px;
-      margin-bottom: 16px;
+      border-radius: 16px;
+      padding: 28px 24px;
+      margin-bottom: 20px;
     }
-    .brand { display: flex; align-items: center; gap: 12px; }
-    .logo {
-      width: 40px; height: 40px; border-radius: 12px;
-      background: var(--accent); color: #052e16;
-      font-weight: 900; font-size: 15px;
-      display: flex; align-items: center; justify-content: center;
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      border-radius: 999px;
+      padding: 4px 12px;
+      margin-bottom: 12px;
     }
-    .brand-title { font-weight: 900; font-size: 16px; }
-    .brand-sub { color: var(--accent); font-size: 12px; font-weight: 700; }
-    .lang-switch {
-      display: inline-flex; background: var(--card-2);
-      border: 1px solid var(--border); border-radius: 12px;
-      padding: 3px; gap: 4px;
+    h1 { margin: 0 0 8px; font-size: 26px; letter-spacing: -0.02em; }
+    .meta { color: var(--muted); font-size: 14px; margin: 0; }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
     }
-    .lang-btn {
-      border: 0; background: transparent; color: var(--muted);
-      font-weight: 800; font-size: 12px; padding: 6px 12px;
-      border-radius: 9px; cursor: pointer;
+    nav a {
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: #0f141c;
     }
-    .lang-btn.active { background: var(--accent); color: #052e16; }
-    .card {
-      background: var(--card); border: 1px solid var(--border);
-      border-radius: 20px; padding: 20px; margin-bottom: 14px;
+    nav a:hover { border-color: var(--accent); color: var(--accent); }
+    nav a.delete-link { border-color: rgba(248, 113, 113, 0.45); color: var(--danger); }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 26px 24px;
+      margin-bottom: 20px;
     }
-    .card.del-box {
-      border-color: rgba(248, 113, 113, 0.45);
-      background: linear-gradient(180deg, rgba(248, 113, 113, 0.07), var(--card));
+    h2 {
+      margin: 0 0 14px;
+      font-size: 20px;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
     }
-    h1 { margin: 0 0 6px; font-size: 22px; font-weight: 900; }
-    h2 { margin: 0 0 8px; font-size: 16px; font-weight: 800; color: var(--accent); }
-    .del-box h2 { color: var(--danger); }
-    p { margin: 0 0 10px; color: #d4d4d8; font-size: 14px; }
-    p:last-child { margin-bottom: 0; }
-    ul { margin: 6px 0 10px; padding-left: 20px; color: #d4d4d8; font-size: 14px; }
+    h3 { margin: 20px 0 8px; font-size: 16px; color: #f1f5f9; }
+    p, li { color: #cbd5e1; font-size: 15px; }
+    ul { padding-left: 20px; margin: 8px 0 12px; }
     li { margin-bottom: 6px; }
-    .meta { color: var(--muted); font-size: 12px; font-weight: 600; }
-    .pill {
-      display: inline-block; background: var(--accent-soft); color: var(--accent);
-      border: 1px solid rgba(16, 185, 129, 0.35); border-radius: 999px;
-      padding: 3px 10px; font-size: 11px; font-weight: 800; margin-bottom: 8px;
+    .callout {
+      border-left: 3px solid var(--warn);
+      background: rgba(245, 158, 11, 0.08);
+      padding: 12px 14px;
+      border-radius: 8px;
+      margin: 14px 0;
+      font-size: 14px;
+      color: #fde68a;
     }
-    .hidden { display: none; }
+    a { color: var(--accent); }
+    code {
+      background: #0d131b;
+      border: 1px solid var(--border);
+      padding: 1px 6px;
+      border-radius: 6px;
+      font-size: 13px;
+      color: #e2e8f0;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 28px;
+    }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <div class="top">
-      <div class="brand">
-        <div class="logo">IR</div>
-        <div>
-          <div class="brand-title">IRONRESET — Fitness RPG</div>
-          <div class="brand-sub">Rellin Studio • v1.5.3</div>
-        </div>
-      </div>
-      <div class="lang-switch" role="group" aria-label="Language selector">
-        <button type="button" id="btn-tr" class="lang-btn active" onclick="setPageLang('tr')">Türkçe</button>
-        <button type="button" id="btn-en" class="lang-btn" onclick="setPageLang('en')">English</button>
-      </div>
-    </div>
+  <div class="container">
+    <header>
+      <span class="badge">v1.5.6 · Güncelleme / Updated: 18 Aralık 2026</span>
+      <h1>IRONRESET — Gizlilik Politikası &amp; Privacy Policy</h1>
+      <p class="meta">
+        Geliştirici / Developer: <strong>Rellin Studio</strong> · Paket / Package: <code>com.ironreset.app</code> · İletişim / Contact: <a href="mailto:rellinstudio@gmail.com">rellinstudio@gmail.com</a>
+      </p>
+      <nav>
+        <a href="#tr">Türkçe (Aydınlatma Metni)</a>
+        <a href="#en">English (Privacy Policy)</a>
+        <a class="delete-link" href="./delete-account.html">Hesap Silme / Delete Account</a>
+      </nav>
+    </header>
 
-    <div id="sec-tr">
-      <div class="card">
-        <span class="pill">6698 SAYILI KVKK &amp; GDPR AYDINLATMA METNİ</span>
-        <h1>Gizlilik Politikası ve Kişisel Verilerin Korunması</h1>
-        <div class="meta">Veri Sorumlusu: Rellin Studio (IRONRESET) • Son Güncelleme: Aralık 2026</div>
-        <p style="margin-top:12px;">
-          IRONRESET, calisthenics antrenmanlarını, su ve kilo hedeflerini, rozetleri ve haftalık lig ilerlemelerini takip eden bir fitness RPG uygulamasıdır. Uygulama <strong>Misafir Modu</strong>nda veya isteğe bağlı <strong>Bulut Hesabı</strong> ile kullanılabilir.
-        </p>
-      </div>
+    <!-- TÜRKÇE -->
+    <section id="tr">
+      <h2>Türkçe — Gizlilik Politikası ve KVKK Aydınlatma Metni</h2>
+      <p>
+        <strong>Rellin Studio</strong> olarak <strong>IRONRESET</strong> (<code>com.ironreset.app</code>) mobil uygulamasını kullanan kişilerin gizliliğine önem veriyoruz. Bu metin, uygulamanın <strong>v1.5.6</strong> sürümü itibarıyla hangi verilerin cihazınızda veya bulut hizmetlerimizde işlendiğini, neden kullanıldığını, üçüncü taraflarla nasıl paylaşıldığını ve haklarınızı açıklar.
+      </p>
 
-      <div class="card">
-        <h2>1. Hangi Veriler İşlenir ve Hukuki Dayanak</h2>
-        <ul>
-          <li><strong>Misafir Modu:</strong> Profil bilgileri, antrenman geçmişi, su/kilo kayıtları ve ayarlar yalnızca kullanıcının cihazındaki yerel depolamada kalır ve sunucularımıza gönderilmez.</li>
-          <li><strong>Bulut Hesabı (İsteğe Bağlı):</strong> E-posta ve şifre ile Bulut Hesabı oluşturulduğunda veya giriş yapıldığında; e-posta adresi, takma ad (nickname), <strong>yaş, cinsiyet, boy, kilo ve kilo geçmişi, hedef kilo, su kayıtları, antrenman geçmişi</strong>, seviye/XP/seri/lig istatistikleri ve uygulama durum kaydı yedekleme ve cihazlar arası senkronizasyon amacıyla işlenir.</li>
-          <li><strong>Sağlık/Vücut Verileri ve Açık Rıza:</strong> Yaş, cinsiyet, boy, kilo, kilo geçmişi, hedef kilo ve antrenman geçmişi sağlıkla ilişkili veriler sayılabileceğinden, bu verilerin bulutta saklanması yalnızca Bulut Hesabı oluştururken verdiğin <strong>açık rızaya</strong> dayanır. Açık rızanı dilediğin zaman hesabını silerek geri çekebilirsin.</li>
-          <li><strong>Haftalık Ligler:</strong> Seviye 5 ve üzeri bulut kullanıcılarının yalnızca takma adı, lig seviyesi, haftalık XP’si ve serisi haftalık lig tablosunda görünür; vücut ölçüleri veya e-posta adresi diğer kullanıcılarla paylaşılmaz.</li>
-        </ul>
-      </div>
+      <h3>1. İşlenen Veriler ve Depolama</h3>
+      <ul>
+        <li><strong>Çevrimdışı / Cihaz İçi Veriler:</strong> Antrenman kayıtları, seviye/XP ilerlemesi, su takibi, temel hesaplamalar, tema/dil tercihleri ve tüketilebilir güçlendirme önbellekleri cihazınızın yerel depolamasında saklanır. Hesap oluşturmadan da bu verileri yerel olarak kullanabilirsiniz.</li>
+        <li><strong>Bulut Hesabı ve Senkronizasyon Verileri (İsteğe Bağlı Hesap):</strong> İlerlemenizi yedeklemek ve haftalık lig sistemine katılmak için hesap oluşturduğunuzda; e-posta adresiniz, benzersiz kullanıcı kimliğiniz (<code>user_id</code>), kullanıcı adınız/takma adınız, seviye, seri (<code>streak</code>), haftalık lig puanı (<code>league_xp</code>), lig kademesi, <code>Iron Coin</code> bakiyesi, sahip olunan/kuşanılan karakter ve çerçeve bilgileri, rekorlar, ödül talep kayıtları, <em>Seri Kurtarma</em> (stok ve kullanım tarihleri) ve <em>XP Takviyesi</em> süre/limit kayıtları <strong>Supabase</strong> altyapısında saklanır.</li>
+        <li><strong>Reklam ve Analitik Verileri (Google AdMob):</strong> Uygulama içinde reklam gösterimi, reklam performans ölçümü ve sahtecilik önleme amacıyla Google AdMob SDK otomatik olarak yaklaşık konum (IP adresi kaynaklı), reklam etkileşimleri, uygulama tanılama verileri ve cihaz/reklam kimlikleri (Android Advertising ID dahil) toplayabilir ve işleyebilir.</li>
+      </ul>
 
-      <div class="card">
-        <h2>2. Sunucular, Reklam ve Hizmet Sağlayıcılar</h2>
-        <ul>
-          <li><strong>Bulut ve Kimlik Doğrulama (Supabase):</strong> Avrupa Birliği sınırları içindeki <strong>Supabase (İrlanda / eu-west-1)</strong> sunucuları kullanılır.</li>
-          <li><strong>Reklam Hizmetleri (Google AdMob):</strong> Ücretsiz sürümde reklam sunumu ve Avrupa (EEA/UK) gizlilik onay akışı (UMP) Google AdMob üzerinden yürütülür. Google AdMob, reklam gösterimi ve geçersiz trafik önleme amacıyla <strong>reklam kimliği (Advertising ID) ve temel cihaz bilgisi</strong> toplayabilir; bu veriler Google’ın kendi Gizlilik Politikasına tabidir.</li>
-          <li><strong>18 Yaş Altı Kullanıcılar (13–17 Yaş):</strong> 13–17 yaş aralığındaki kullanıcılar için reklamlar kişiselleştirilmeden (yaş altı onay işaretiyle) sunulur.</li>
-          <li><strong>Diğer Analitik ve İzleme SDK’ları:</strong> Google AdMob dışında başka hiçbir üçüncü taraf analitik, davranışsal izleme veya reklam SDK’sı kullanılmaz.</li>
-        </ul>
-      </div>
+      <h3>2. Verilerin Kullanım Amaçları</h3>
+      <ul>
+        <li>Temel uygulama özelliklerini, antrenman ve oyunlaştırma sistemlerini çalıştırmak.</li>
+        <li>Hesap kimlik doğrulama, bulut kaydı, haftalık lig sıralaması ve kozmetik/tüketilebilir eşya satın alımlarında sunucu tarafı doğrulama ve hile önleme sağlamak.</li>
+        <li>Ödüllü ve standart reklamların sunulmasını, ölçümünü ve güvenliğini sağlamak.</li>
+        <li>Teknik hataları tespit edip performansı iyileştirmek ve destek taleplerine yanıt vermek.</li>
+      </ul>
 
-      <div class="card">
-        <h2>3. Güvenlik, Saklama Süresi ve KVKK / GDPR Hakların</h2>
-        <ul>
-          <li><strong>Güvenlik:</strong> Veriler TLS şifrelemesi ile aktarılır ve veritabanında satır düzeyi güvenlik (RLS) kurallarıyla korunur.</li>
-          <li><strong>Saklama Süresi:</strong> Bulut verilerin hesabın silinene kadar saklanır. Hesap silme işlemi veya talebi üzerine tüm bulut verilerin makul süre içinde kalıcı olarak silinir.</li>
-          <li><strong>Hakların:</strong> KVKK Madde 11 ve GDPR kapsamında verilerine erişim, düzeltme, silme, açık rızayı geri çekme ve işlemeye itiraz haklarına sahipsin.</li>
-        </ul>
-      </div>
+      <h3>3. Üçüncü Taraf Hizmet Sağlayıcılar</h3>
+      <ul>
+        <li><strong>Supabase:</strong> Kimlik doğrulama, veritabanı barındırma ve sunucu tarafı doğrulama (RPC) hizmetleri. Veriler aktarım sırasında <strong>TLS</strong> ile, depolanırken <strong>AES-256</strong> ile korunur; parolalar geri döndürülemez şekilde özetlenerek (<code>bcrypt</code>) saklanır. Erişimler satır düzeyinde güvenlik (RLS) politikalarıyla sınırlandırılır.</li>
+        <li><strong>Google AdMob:</strong> Reklam gösterimi ve ölçümü. AEA, Birleşik Krallık ve İsviçre kullanıcıları için reklam rıza tercihleri Google User Messaging Platform (UMP) üzerinden yönetilir ve desteklenen sürümlerde uygulama içi gizlilik seçeneklerinden değiştirilebilir. Google'ın gizlilik politikası: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
+      </ul>
+      <p>Verileriniz hiçbir şekilde tarafımızca üçüncü kişilere satılmaz.</p>
 
-      <div class="card del-box">
-        <h2>4. Hesap ve Verilerin Kalıcı Olarak Silinmesi</h2>
-        <ul>
-          <li><strong>Uygulama İçinden Anında Silme:</strong> Uygulamayı aç → <strong>Ayarlar</strong> (sağ üst dişli ikonu) → <strong>Hesabı Sil</strong> → <strong>Evet, Sil</strong> adımını izle. Bu işlem hem Supabase sunucusundaki hesabını/kayıtlarını hem de cihazdaki verileri kalıcı olarak siler.</li>
-          <li><strong>Uygulamaya Erişemeden Silme Talebi:</strong> Uygulamayı sildiysen veya hesabına erişemiyorsan, kayıtlı e-posta adresinden <strong>rellinstudio@gmail.com</strong> adresine “IRONRESET Hesap Silme Talebi” başlığıyla yazarak kalıcı silme talep edebilirsin; talebin üzerine verilerin makul süre içinde kalıcı olarak silinir.</li>
-        </ul>
-      </div>
-    </div>
+      <h3>4. Veri Saklama ve Hesap / Veri Silme</h3>
+      <p>
+        Hesabınız ve bulut verileriniz, siz silme talebinde bulunana kadar veya hesap aktif olduğu sürece saklanır. Cihaz içi verilerinizi uygulama ayarlarından depolama alanını temizleyerek ya da uygulamayı kaldırarak silebilirsiniz. Bulut hesabınızı ve bağlı tüm oyun/profil verilerinizi silmek için uygulama içindeki <em>Hesabı Sil</em> seçeneğini kullanabilir veya uygulamaya ihtiyaç duymadan <a href="./delete-account.html"><strong>Hesap ve Veri Silme Sayfası</strong></a> üzerinden talepte bulunabilirsiniz.
+      </p>
 
-    <div id="sec-en" class="hidden">
-      <div class="card">
-        <span class="pill">PRIVACY POLICY &amp; GDPR / KVKK NOTICE</span>
-        <h1>Privacy Policy &amp; Account Deletion</h1>
-        <div class="meta">Data Controller: Rellin Studio (IRONRESET) • Last Updated: December 2026</div>
-        <p style="margin-top:12px;">
-          IRONRESET is a fitness RPG app for tracking workouts, hydration, weight logs, badges, and weekly leagues. You can use it in <strong>Guest Mode</strong> or with an optional <strong>Cloud Account</strong>.
-        </p>
-      </div>
+      <h3>5. KVKK ve GDPR Kapsamındaki Haklarınız</h3>
+      <p>
+        6698 sayılı KVKK (11. madde) ve uygulanabilir olduğu ölçüde Avrupa Birliği GDPR kapsamında; verilerinizin işlenip işlenmediğini öğrenme, düzeltilmesini veya silinmesini isteme, işlemeye itiraz etme ve ilgili veri koruma otoritesine (Türkiye'de KVKK Kurulu) başvurma haklarına sahipsiniz. Bulut altyapısı (Supabase) ve reklam hizmetleri (Google AdMob) Türkiye dışındaki sunucularda barındırılabildiği için veriler yurt dışına aktarılabilir. Tüm talepleriniz için <a href="mailto:rellinstudio@gmail.com">rellinstudio@gmail.com</a> adresinden bize ulaşabilirsiniz.
+      </p>
 
-      <div class="card">
-        <h2>1. Data We Process &amp; Legal Basis</h2>
-        <ul>
-          <li><strong>Guest Mode:</strong> Profile details, workout history, water/weight logs, and settings stay strictly on your device and are not sent to our servers.</li>
-          <li><strong>Cloud Account (Optional):</strong> When you sign up or sign in to a Cloud Account, your email, nickname, <strong>age, sex, height, weight and weight history, target weight, hydration logs, workout history</strong>, level/XP/streak/league stats, and saved app state are stored for backup and cross-device sync.</li>
-          <li><strong>Health-Related Data &amp; Explicit Consent:</strong> Because age, sex, height, weight, weight history, target weight, and workout history may constitute health-related data under GDPR/KVKK, cloud storage of these records relies on your <strong>explicit consent</strong> given during account creation. You may withdraw your consent at any time by deleting your account.</li>
-          <li><strong>Weekly Leagues:</strong> For Level 5+ cloud users, only your nickname, league tier, weekly XP, and streak appear on the weekly leaderboard; body measurements and email addresses are never shared with other users.</li>
-        </ul>
-      </div>
+      <h3>6. Çocukların Gizliliği</h3>
+      <p>
+        IRONRESET, 13 yaşın altındaki çocuklara yönelik değildir ve bu yaş grubundan bilerek kişisel veri toplanmaz. Bir çocuğa ait veri paylaşıldığını düşünüyorsanız lütfen bizimle iletişime geçin; ilgili kayıtları en kısa sürede silelim.
+      </p>
 
-      <div class="card">
-        <h2>2. Infrastructure, Ads &amp; Third-Party Services</h2>
-        <ul>
-          <li><strong>Cloud &amp; Auth (Supabase):</strong> Hosted on <strong>Supabase (European Union — Ireland / eu-west-1)</strong>.</li>
-          <li><strong>Advertising (Google AdMob):</strong> Ads and EEA/UK privacy consent flows (UMP) are served via Google AdMob. Google AdMob may collect the <strong>Advertising ID and basic device information</strong> for ad delivery and fraud prevention, subject to Google’s Privacy Policy.</li>
-          <li><strong>Users Under 18 (Ages 13–17):</strong> For users aged 13–17, ads are requested as non-personalized (tagged for under age of consent).</li>
-          <li><strong>Other Analytics &amp; Tracking SDKs:</strong> Aside from Google AdMob, no other third-party analytics, behavioral tracking, or advertising SDKs are used.</li>
-        </ul>
+      <div class="callout">
+        <strong>Sağlık ve Egzersiz Uyarısı:</strong> IRONRESET genel fitness ve oyunlaştırılmış alışkanlık takibi sağlar; tıbbi tavsiye, teşhis veya tedavi sunmaz. Herhangi bir sağlık sorununuz varsa egzersiz programına başlamadan önce bir sağlık uzmanına danışın.
       </div>
+    </section>
 
-      <div class="card">
-        <h2>3. Security, Retention &amp; Privacy Rights</h2>
-        <ul>
-          <li><strong>Security:</strong> Data is encrypted in transit (TLS) and protected by Row Level Security (RLS) so only your account can access your save.</li>
-          <li><strong>Retention:</strong> Cloud data is retained until your account is deleted. Upon account deletion or a verified deletion request, your data is permanently deleted within a reasonable timeframe.</li>
-          <li><strong>Your Rights:</strong> Under GDPR and KVKK, you may request access, rectification, erasure, withdrawal of consent, or object to processing.</li>
-        </ul>
-      </div>
+    <!-- ENGLISH -->
+    <section id="en">
+      <h2>English — Privacy Policy</h2>
+      <p>
+        <strong>Rellin Studio</strong> respects your privacy while using the <strong>IRONRESET</strong> (<code>com.ironreset.app</code>) mobile application. This Privacy Policy explains, as of version <strong>v1.5.6</strong>, what information is processed locally or in the cloud, how it is used and secured, which third-party services are involved, and how you can manage or delete your data.
+      </p>
 
-      <div class="card del-box">
-        <h2>4. Permanently Deleting Your Account &amp; Data</h2>
-        <ul>
-          <li><strong>In-App Deletion:</strong> Open IRONRESET → <strong>Settings</strong> (top-right gear icon) → <strong>Delete Account</strong> → <strong>Yes, Delete</strong>. This permanently removes your Supabase account/records and local device data.</li>
-          <li><strong>External Deletion Request:</strong> If you no longer have the app or cannot access your account, email <strong>rellinstudio@gmail.com</strong> from your registered email address with the subject “IRONRESET Account Deletion Request”; upon request, your data will be permanently deleted within a reasonable timeframe.</li>
-        </ul>
+      <h3>1. Data We Process</h3>
+      <ul>
+        <li><strong>Local / On-Device Data:</strong> Workout logs, XP progress, water tracking, basic calculations, language/UI preferences, and cached consumable states are stored locally on your device. You can use offline features without creating an account.</li>
+        <li><strong>Cloud Account &amp; Sync Data (Optional Account):</strong> When you sign up to back up progress or join weekly leagues, we process your email address, unique user ID (<code>user_id</code>), display name/nickname, level, workout streak, weekly league XP (<code>league_xp</code>), league tier, <code>Iron Coin</code> balance, owned/equipped heroes and frames, personal records, reward claim ledger, <em>Streak Freeze</em> inventory/usage dates, and <em>XP Boost</em> expiration/weekly limit data via <strong>Supabase</strong>.</li>
+        <li><strong>Advertising &amp; Diagnostic Data (Google AdMob):</strong> To serve ads, measure ad performance, and prevent fraud, the Google Mobile Ads SDK may automatically collect and share approximate location (derived from IP address), app/ad interactions, diagnostic information, and device/account identifiers (including the Android Advertising ID).</li>
+      </ul>
+
+      <h3>2. How We Use Data</h3>
+      <ul>
+        <li>To operate core fitness tracking, progression, cosmetics, and weekly league features.</li>
+        <li>To authenticate accounts, sync cloud progress, enforce server-side purchase/reward integrity, and prevent abuse or exploits.</li>
+        <li>To display and measure advertisements and prevent invalid traffic/fraud.</li>
+        <li>To diagnose crashes, improve app stability, and respond to user support requests.</li>
+      </ul>
+
+      <h3>3. Third-Party Service Providers</h3>
+      <ul>
+        <li><strong>Supabase:</strong> Authentication, database hosting, and server-side validation (RPC). Data is encrypted in transit via <strong>TLS</strong> and at rest via <strong>AES-256</strong>; passwords are stored as salted cryptographic hashes (<code>bcrypt</code>). Database access is restricted using Row Level Security (RLS).</li>
+        <li><strong>Google AdMob:</strong> Advertising delivery and measurement. For users in the EEA, UK, and Switzerland, ad consent is handled through Google's User Messaging Platform (UMP), and privacy choices can be revisited in app settings where applicable. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.</li>
+      </ul>
+      <p>We do not sell your personal data to third parties.</p>
+
+      <h3>4. Data Retention &amp; Deletion</h3>
+      <p>
+        Account and cloud data are retained while your account remains active or until you request deletion. Local-only data can be removed at any time by clearing app storage or uninstalling IRONRESET. To permanently delete your cloud account and associated profile/league data, use the in-app <em>Delete Account</em> option or submit a request without reinstalling the app on our <a href="./delete-account.html"><strong>Account &amp; Data Deletion Page</strong></a>.
+      </p>
+
+      <h3>5. Your Rights (GDPR &amp; KVKK)</h3>
+      <p>
+        Depending on your location (including under the GDPR and Turkish Law No. 6698 / KVKK), you may request access to, correction of, or deletion of your personal data, object to certain processing, withdraw consent where applicable, or lodge a complaint with your local data protection authority. Cloud and ad services may process data outside your country of residence. To exercise these rights, email <a href="mailto:rellinstudio@gmail.com">rellinstudio@gmail.com</a>.
+      </p>
+
+      <h3>6. Children's Privacy</h3>
+      <p>
+        IRONRESET is not directed at children under 13, and we do not knowingly collect personal data from children under 13. Contact us if you believe a child has provided personal information so we can promptly remove it.
+      </p>
+
+      <div class="callout">
+        <strong>Health &amp; Fitness Disclaimer:</strong> IRONRESET is a general fitness and habit-tracking app and does not provide medical advice, diagnosis, or treatment. Consult a qualified healthcare professional before starting a new exercise routine if you have any medical concerns.
       </div>
-    </div>
+    </section>
+
+    <section>
+      <h2>İletişim / Contact</h2>
+      <p>
+        Bu politika veya verilerinizle ilgili sorularınız için / For questions about this policy or your data:<br />
+        <strong>Rellin Studio</strong> — <a href="mailto:rellinstudio@gmail.com">rellinstudio@gmail.com</a>
+      </p>
+    </section>
+
+    <footer>
+      © 2026 Rellin Studio · IRONRESET (v1.5.6) · <a href="./delete-account.html">Hesap Silme / Delete Account</a>
+    </footer>
   </div>
-
-  <script>
-    function setPageLang(lang) {
-      var isTr = lang === "tr";
-      document.documentElement.lang = isTr ? "tr" : "en";
-      document.getElementById("sec-tr").classList.toggle("hidden", !isTr);
-      document.getElementById("sec-en").classList.toggle("hidden", isTr);
-      document.getElementById("btn-tr").classList.toggle("active", isTr);
-      document.getElementById("btn-en").classList.toggle("active", !isTr);
-    }
-  </script>
 </body>
 </html>
