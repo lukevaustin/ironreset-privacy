@@ -8,4 +8,3 @@
 ## İçerik
 - `index.html` — Güncel Gizlilik Politikası ve KVKK Aydınlatma Metni (TR / EN; yerel depolama, Supabase bulut hesabı/lig ve Google AdMob verilerini kapsar)
 - `delete-account.html` — Google Play uyumlu hesap ve veri silme talep sayfası (TR / EN)
-- `verified.html` — Supabase e-posta doğrulama sonrası yönlendirme sayfası *(varsa)*
